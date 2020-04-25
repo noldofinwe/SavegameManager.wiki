@@ -1,0 +1,49 @@
+# Configuration
+When you startup the PBEM manager for the first time, it will ask you to set it up:
+![](https://i.imgur.com/hBS3u50.png)
+
+You can fill in your player name **always keep this the same**.
+And the Azure Blobstorage connection string.
+
+## Azure Blob storage
+This is basically a cloud file storage, you can create one following this [Guide](https://docs.microsoft.com/nl-nl/azure/storage/blobs/storage-blob-create-account-block-blob?tabs=azure-portal).
+
+Next you will want to get the connection string from the Blob storage, you can find this following this [Guide](https://docs.microsoft.com/en-gb/azure/storage/common/storage-configure-connection-string)
+
+Now we should have something like this:
+![](https://i.imgur.com/b84yq7o.png)
+
+
+Next we can add a list of games we would like to support.
+Pay attention here that the extension should be without a . (e.g.: *.sav will be sav)
+![](https://i.imgur.com/3yvqbYm.png)
+
+When we added a couple of games we can Save the settings:
+![](https://i.imgur.com/JhLWjUn.png)
+
+# Starting a new game
+First you need to create a hotseat/PBEM in the game of your choice. 
+Do your turn and remember the order of the players.
+
+In the PBEM game manager go to File -> New game
+You should now see the following screen:
+![](https://i.imgur.com/JsIItZ0.png)
+
+Give a name and select what Game belongs to it.
+
+![](https://i.imgur.com/6yx7KUG.png)
+
+Select the Savegame file and add the players in the right order.
+
+![](https://i.imgur.com/5jKhlli.png)
+
+Press save and now the game should be added to your list of games.
+![](https://i.imgur.com/HvKAk89.png) 
+When you press sync it should be uploaded for the next player.
+
+
+
+
+
+
+
