@@ -10,7 +10,14 @@ This is basically a cloud file storage, you can create one following this [Guide
 
 Next you will want to get the connection string from the Blob storage, you can find this following this [Guide](https://docs.microsoft.com/en-gb/azure/storage/common/storage-configure-connection-string)
 
-Now we should have something like this:
+You needs one blobstorage per group of friends who you're playing with. 
+
+**So why are you not hosting a blob storage as a service?**
+This would probably make it a lot easier for many to use this tool, as even though an Azure account is free, and an blobstorage is free for the first 12 months. For many it might be to difficult to set it up. 
+The problem is security, the tool now requires a connection string to the storage which is in plain text in the appsettings.json file. If this connection string would get in the wrong hands, people could delete savegames or upload other items. 
+Therefor it is fine to share it among friends, but I advise not to share it with public.
+
+Now let's get on with configuring the too, we should have something like this:
 ![](https://i.imgur.com/b84yq7o.png)
 
 
