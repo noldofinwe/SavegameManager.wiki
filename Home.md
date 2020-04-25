@@ -39,7 +39,11 @@ Select the Savegame file and add the players in the right order.
 
 Press save and now the game should be added to your list of games.
 ![](https://i.imgur.com/HvKAk89.png) 
+
 When you press sync it should be uploaded for the next player.
+
+When someone tells you it's your turn you open the application, and press Sync. The tool should show you the files that are new and the ones that are changes (Downloaded). 
+You do your turn and as soon as you're done and save the game (preferably override the old savegame), then you press sync again and the status should say Uploaded. Now you can give the next player a message that it is his turn.
 
 
 
